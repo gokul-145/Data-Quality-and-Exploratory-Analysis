@@ -1,0 +1,9 @@
+Rows=15, columns=11
+Missing values: 0
+Duplicate rows: 0; duplicate CustomerID: 0
+Impossible values (age, tenure, charges, tickets): 0
+TotalCharges != Tenure x MonthlyCharges: 0
+IQR outliers in Age: 0
+IQR outliers in TenureMonths: 0
+IQR outliers in MonthlyCharges: 0
+IQR outliers in SupportTickets: 0
